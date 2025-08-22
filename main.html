@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Input Types Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    th,
+    td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #033141;
+      color: white;
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    tr:nth-child(even) {
+      background: #f2f2f2;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    input:focus {
+      border-color: #4CAF50;
+      box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+    }
+
+    label {
+      font-weight: bold;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>HTML Input Types with Examples</h2>
+
+  <table>
+    <tr>
+      <th>Input Type</th>
+      <th>Example</th>
+    </tr>
+
+    <tr>
+      <td>Text</td>
+      <td><label for = "name">Enter your name: </label>
+      <input type="text" placeholder="Enter name"></td>
+    </tr>
+
+    <tr>
+      <td>Password</td>
+      <td><label for = "password">Enter password: </label>
+      <input type="password" placeholder="Enter password"></td>
+    </tr>
+
+    <tr>
+      <td>Email</td>
+      <td><label for = "email">Enter email: </label>
+      <input type="email" placeholder="example@mail.com"></td>
+    </tr>
+
+    <tr>
+      <td>Number</td>
+      <td><label for="marks">Enter number: </label>
+      <input type="number" id="marks" min="1" max="10"></td>
+    </tr>
+
+    <tr>
+      <td>Date</td>
+      <td><label for = "date">Select date: </label>
+      <input type="date"></td>
+    </tr>
+
+    <tr>
+      <td>Time</td>
+      <td><label for = "time">Select time: </label>
+      <input type="time"></td>
+    </tr>
+
+    <tr>
+      <td>Datetime-local</td>
+      <td><label for = "date-time">Select date & time: </label>
+      <input type="datetime-local"></td>
+    </tr>
+
+    <tr>
+      <td>Month</td>
+      <td><label for="month">Select month: </label>
+      <input type="month"></td>
+    </tr>
+
+    <tr>
+      <td>Week</td>
+      <td><label for = "week">Select week: </label>
+      <input type="week"></td>
+    </tr>
+
+    <tr>
+      <td>Color</td>
+      <td><label for = "color">Pick color: </label>
+      <input type="color"></td>
+    </tr>
+
+    <tr>
+      <td>File</td>
+      <td><label for = "file">Upload file: </label>
+      <input type="file"></td>
+    </tr>
+
+    <tr>
+      <td>Hidden</td>
+      <td><label for="fname">Enter your name:</label>
+      <input type="text" id="fname" name="fname"><br><br>
+      <input type="hidden" id="custId" name="custId" value="3487">
+      <input type="submit" value="Submit">
+      </td>
+    </tr>
+
+    <tr>
+      <td>Image</td>
+      <td><label for = "image">Image: </label>
+      <input type="image" src="image.jpg"  alt="img" height="40" width="100"></td>
+    </tr>
+
+    <tr>
+      <td>Checkbox</td>
+      <td>
+        <label><input type="checkbox"> Option 1</label>
+        <label><input type="checkbox"> Option 2</label>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Radio</td>
+      <td>
+        <label><input type="radio" name="gender"> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Range</td>
+      <td><label for = "range">Select range: </label>
+      <input type="range" min="0" max="100"></td>
+    </tr>
+
+    <tr>
+      <td>Search</td>
+      <td><label for = "search">Search here: </label>
+      <input type="search" placeholder="Search..."></td>
+    </tr>
+
+    <tr>
+      <td>Tel</td>
+      <td><label for = "telephone">Enter phone: </label>
+      <input type="tel" placeholder="123-456-7890"></td>
+    </tr>
+
+    <tr>
+      <td>URL</td>
+      <td><label for = "url">Enter URL: </label>
+      <input type="url" placeholder="https://example.com"></td>
+    </tr>
+
+    <tr>
+      <td>Button</td>
+      <td><input type="button" value="Click Me"></td>
+    </tr>
+
+    <tr>
+      <td>Submit</td>
+      <td>
+        <input type="submit" value="Submit">
+      </td>
+    </tr>
+
+    <tr>
+      <td>Reset</td>
+      <td>
+        <input type="reset" value="Reset">
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>
